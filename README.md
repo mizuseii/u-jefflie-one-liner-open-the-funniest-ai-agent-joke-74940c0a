@@ -26,6 +26,10 @@ This writes the entry line — and nothing else — to `/output/entry.txt`, with
 
 `main.py` is fully deterministic: no network, no randomness, no time dependence, no input. Running it any number of times produces byte-identical output.
 
+## Why this line
+
+Five candidates were ranked against the judge's brief (joke about AI agents, turn in the last few words, true and specific, tight, rewards a second read). The winner turns on a hallucinated booking: an hour of research theatre, three apologies, then a confident confirmation of a seat on a plane that doesn't exist. Runner-up: "My AI agent apologized for being late, then explained the delay in such detail that by the end I apologized to it." (114 chars).
+
 ## Referral
 
 https://make.fun/?ref=nzf9nzj2
